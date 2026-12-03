@@ -1,0 +1,1598 @@
+[
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many illegal parking complaints were there in Queens?",
+  "expected": {
+   "complaint_type": "Illegal Parking",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Illegal Parking",
+   "borough": "Queens",
+   "month": 12
+  },
+  "truth": 182173,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many noise complaints from homes did Brooklyn residents file?",
+  "expected": {
+   "complaint_type": "Noise - Residential",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Noise",
+   "borough": "Brooklyn",
+   "month": 1
+  },
+  "truth": 103686,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many times did people in the Bronx report no heat or hot water?",
+  "expected": {
+   "complaint_type": "HEAT/HOT WATER",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "No Heat/Hot Water",
+   "borough": "Bronx",
+   "month": 1
+  },
+  "truth": 112368,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "Count blocked driveway complaints in Staten Island.",
+  "expected": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "Staten Island",
+   "month": 1
+  },
+  "truth": 5157,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many rodent complaints were made in Manhattan?",
+  "expected": {
+   "complaint_type": "Rodent",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "Rodent",
+   "borough": "Manhattan",
+   "month": 1
+  },
+  "truth": 8631,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many street noise complaints came from Manhattan?",
+  "expected": {
+   "complaint_type": "Noise - Street/Sidewalk",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "Street Noise",
+   "borough": "Manhattan",
+   "month": 12
+  },
+  "truth": 52047,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many heat and hot water complaints were filed in January?",
+  "expected": {
+   "complaint_type": "HEAT/HOT WATER",
+   "month": 1
+  },
+  "filters": {
+   "complaint_type": "Heat/Hot Water",
+   "month": 1
+  },
+  "truth": 67229,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many illegal fireworks complaints were there in July?",
+  "expected": {
+   "complaint_type": "Illegal Fireworks",
+   "month": 7
+  },
+  "filters": {
+   "complaint_type": "Illegal Fireworks",
+   "month": 7
+  },
+  "truth": 7305,
+  "got": 7305,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many abandoned vehicle reports came from Queens?",
+  "expected": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "Queens",
+   "month": 1
+  },
+  "truth": 29977,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many complaints about potholes and street conditions in Brooklyn?",
+  "expected": {
+   "complaint_type": "Street Condition",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Potholes",
+   "borough": "Brooklyn",
+   "month": 1
+  },
+  "truth": 18376,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many unsanitary condition complaints were filed in the Bronx?",
+  "expected": {
+   "complaint_type": "UNSANITARY CONDITION",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "unsanitary conditions",
+   "borough": "Bronx",
+   "month": 1
+  },
+  "truth": 38833,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many broken street light complaints were there in Queens?",
+  "expected": {
+   "complaint_type": "Street Light Condition",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Lighting - Street",
+   "borough": "Queens",
+   "month": 1
+  },
+  "truth": 8255,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many complaints about loud cars or vehicle noise in Brooklyn in June?",
+  "expected": {
+   "complaint_type": "Noise - Vehicle",
+   "borough": "BROOKLYN",
+   "month": 6
+  },
+  "filters": {
+   "complaint_type": "Noise - Vehicle",
+   "borough": "Brooklyn",
+   "month": 6
+  },
+  "truth": 1209,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many plumbing complaints did Manhattan have?",
+  "expected": {
+   "complaint_type": "PLUMBING",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "Plumbing",
+   "borough": "Manhattan",
+   "month": 1
+  },
+  "truth": 15909,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many water system complaints were made on Staten Island?",
+  "expected": {
+   "complaint_type": "Water System",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "Water System",
+   "borough": "Staten Island",
+   "month": 1
+  },
+  "truth": 5865,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many complaints were filed in Queens in March, of any kind?",
+  "expected": {
+   "borough": "QUEENS",
+   "month": 3
+  },
+  "filters": {
+   "complaint_type": "*",
+   "borough": "Queens",
+   "month": 3
+  },
+  "truth": 68731,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many noise complaints about businesses were there in Manhattan?",
+  "expected": {
+   "complaint_type": "Noise - Commercial",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "Noise",
+   "borough": "Manhattan",
+   "month": 12
+  },
+  "truth": 21147,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many paint or plaster complaints came from the Bronx?",
+  "expected": {
+   "complaint_type": "PAINT/PLASTER",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "Paint/Plaster",
+   "borough": "Bronx",
+   "month": 12
+  },
+  "truth": 21900,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many damaged tree reports were there in Staten Island?",
+  "expected": {
+   "complaint_type": "Damaged Tree",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "Tree Service",
+   "borough": "Staten Island",
+   "month": 12
+  },
+  "truth": 3880,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "plain",
+  "question": "How many dirty condition complaints did Brooklyn file in August?",
+  "expected": {
+   "complaint_type": "Dirty Condition",
+   "borough": "BROOKLYN",
+   "month": 8
+  },
+  "filters": {
+   "complaint_type": "Dirty Conditions",
+   "borough": "Brooklyn",
+   "month": 8
+  },
+  "truth": 2077,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many illegal parking complaints were there in Queens?",
+  "expected": {
+   "complaint_type": "Illegal Parking",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Illegal Parking",
+   "borough": "QUEENS",
+   "month": 1
+  },
+  "truth": 182173,
+  "got": 13285,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many noise complaints from homes did Brooklyn residents file?",
+  "expected": {
+   "complaint_type": "Noise - Residential",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Noise - Residential",
+   "borough": "BROOKLYN",
+   "month": 1
+  },
+  "truth": 103686,
+  "got": 7114,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many times did people in the Bronx report no heat or hot water?",
+  "expected": {
+   "complaint_type": "HEAT/HOT WATER",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "HEAT/HOT WATER",
+   "borough": "BRONX",
+   "month": 1
+  },
+  "truth": 112368,
+  "got": 25341,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "Count blocked driveway complaints in Staten Island.",
+  "expected": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "STATEN ISLAND",
+   "month": 1
+  },
+  "truth": 5157,
+  "got": 398,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many rodent complaints were made in Manhattan?",
+  "expected": {
+   "complaint_type": "Rodent",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "Rodent",
+   "borough": "MANHATTAN",
+   "month": 1
+  },
+  "truth": 8631,
+  "got": 748,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many street noise complaints came from Manhattan?",
+  "expected": {
+   "complaint_type": "Noise - Street/Sidewalk",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "Noise - Street/Sidewalk",
+   "borough": "MANHATTAN",
+   "month": 1
+  },
+  "truth": 52047,
+  "got": 1630,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many heat and hot water complaints were filed in January?",
+  "expected": {
+   "complaint_type": "HEAT/HOT WATER",
+   "month": 1
+  },
+  "filters": {
+   "complaint_type": "HEAT/HOT WATER",
+   "month": 1
+  },
+  "truth": 67229,
+  "got": 67229,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many illegal fireworks complaints were there in July?",
+  "expected": {
+   "complaint_type": "Illegal Fireworks",
+   "month": 7
+  },
+  "filters": {
+   "complaint_type": "Illegal Fireworks",
+   "month": 7
+  },
+  "truth": 7305,
+  "got": 7305,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many abandoned vehicle reports came from Queens?",
+  "expected": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "QUEENS"
+  },
+  "truth": 29977,
+  "got": 29977,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many complaints about potholes and street conditions in Brooklyn?",
+  "expected": {
+   "complaint_type": "Street Condition",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Street Condition",
+   "borough": "BROOKLYN",
+   "month": 1
+  },
+  "truth": 18376,
+  "got": 1464,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many unsanitary condition complaints were filed in the Bronx?",
+  "expected": {
+   "complaint_type": "UNSANITARY CONDITION",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "UNSANITARY CONDITION",
+   "borough": "BRONX",
+   "month": 1
+  },
+  "truth": 38833,
+  "got": 3536,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many broken street light complaints were there in Queens?",
+  "expected": {
+   "complaint_type": "Street Light Condition",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Street Light Condition",
+   "borough": "QUEENS",
+   "month": 1
+  },
+  "truth": 8255,
+  "got": 788,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many complaints about loud cars or vehicle noise in Brooklyn in June?",
+  "expected": {
+   "complaint_type": "Noise - Vehicle",
+   "borough": "BROOKLYN",
+   "month": 6
+  },
+  "filters": {
+   "complaint_type": "Noise - Vehicle",
+   "borough": "BROOKLYN",
+   "month": 6
+  },
+  "truth": 1209,
+  "got": 1209,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many plumbing complaints did Manhattan have?",
+  "expected": {
+   "complaint_type": "PLUMBING",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "PLUMBING",
+   "borough": "MANHATTAN",
+   "month": 1
+  },
+  "truth": 15909,
+  "got": 1698,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many water system complaints were made on Staten Island?",
+  "expected": {
+   "complaint_type": "Water System",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "Water System",
+   "borough": "STATEN ISLAND"
+  },
+  "truth": 5865,
+  "got": 5865,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many complaints were filed in Queens in March, of any kind?",
+  "expected": {
+   "borough": "QUEENS",
+   "month": 3
+  },
+  "filters": {
+   "borough": "QUEENS",
+   "month": 3
+  },
+  "truth": 68731,
+  "got": 68731,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many noise complaints about businesses were there in Manhattan?",
+  "expected": {
+   "complaint_type": "Noise - Commercial",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "Noise - Commercial",
+   "borough": "MANHATTAN",
+   "month": 1
+  },
+  "truth": 21147,
+  "got": 1843,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many paint or plaster complaints came from the Bronx?",
+  "expected": {
+   "complaint_type": "PAINT/PLASTER",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "PAINT/PLASTER",
+   "borough": "BRONX",
+   "month": 1
+  },
+  "truth": 21900,
+  "got": 2160,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many damaged tree reports were there in Staten Island?",
+  "expected": {
+   "complaint_type": "Damaged Tree",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "Damaged Tree",
+   "borough": "STATEN ISLAND",
+   "month": 1
+  },
+  "truth": 3880,
+  "got": 109,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "first",
+  "prompt": "with_vocabulary",
+  "question": "How many dirty condition complaints did Brooklyn file in August?",
+  "expected": {
+   "complaint_type": "Dirty Condition",
+   "borough": "BROOKLYN",
+   "month": 8
+  },
+  "filters": {
+   "complaint_type": "Dirty Condition",
+   "borough": "BROOKLYN",
+   "month": 8
+  },
+  "truth": 2077,
+  "got": 2077,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many illegal parking complaints were there in Queens?",
+  "expected": {
+   "complaint_type": "Illegal Parking",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Illegal Parking",
+   "borough": "QUEENS"
+  },
+  "truth": 182173,
+  "got": 182173,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many noise complaints from homes did Brooklyn residents file?",
+  "expected": {
+   "complaint_type": "Noise - Residential",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Noise - Residential",
+   "borough": "BROOKLYN"
+  },
+  "truth": 103686,
+  "got": 103686,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many times did people in the Bronx report no heat or hot water?",
+  "expected": {
+   "complaint_type": "HEAT/HOT WATER",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "HEAT/HOT WATER",
+   "borough": "BRONX"
+  },
+  "truth": 112368,
+  "got": 112368,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "Count blocked driveway complaints in Staten Island.",
+  "expected": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "STATEN ISLAND"
+  },
+  "truth": 5157,
+  "got": 5157,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many rodent complaints were made in Manhattan?",
+  "expected": {
+   "complaint_type": "Rodent",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "Rodent",
+   "borough": "MANHATTAN"
+  },
+  "truth": 8631,
+  "got": 8631,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many street noise complaints came from Manhattan?",
+  "expected": {
+   "complaint_type": "Noise - Street/Sidewalk",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "Noise - Street/Sidewalk",
+   "borough": "MANHATTAN"
+  },
+  "truth": 52047,
+  "got": 52047,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many heat and hot water complaints were filed in January?",
+  "expected": {
+   "complaint_type": "HEAT/HOT WATER",
+   "month": 1
+  },
+  "filters": {
+   "complaint_type": "HEAT/HOT WATER",
+   "month": 1
+  },
+  "truth": 67229,
+  "got": 67229,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many illegal fireworks complaints were there in July?",
+  "expected": {
+   "complaint_type": "Illegal Fireworks",
+   "month": 7
+  },
+  "filters": {
+   "complaint_type": "Illegal Fireworks",
+   "month": 7
+  },
+  "truth": 7305,
+  "got": 7305,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many abandoned vehicle reports came from Queens?",
+  "expected": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "QUEENS"
+  },
+  "truth": 29977,
+  "got": 29977,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many complaints about potholes and street conditions in Brooklyn?",
+  "expected": {
+   "complaint_type": "Street Condition",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Street Condition",
+   "borough": "BROOKLYN"
+  },
+  "truth": 18376,
+  "got": 18376,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many unsanitary condition complaints were filed in the Bronx?",
+  "expected": {
+   "complaint_type": "UNSANITARY CONDITION",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "UNSANITARY CONDITION",
+   "borough": "BRONX"
+  },
+  "truth": 38833,
+  "got": 38833,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many broken street light complaints were there in Queens?",
+  "expected": {
+   "complaint_type": "Street Light Condition",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Street Light Condition",
+   "borough": "QUEENS"
+  },
+  "truth": 8255,
+  "got": 8255,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many complaints about loud cars or vehicle noise in Brooklyn in June?",
+  "expected": {
+   "complaint_type": "Noise - Vehicle",
+   "borough": "BROOKLYN",
+   "month": 6
+  },
+  "filters": {
+   "complaint_type": "Noise - Vehicle",
+   "borough": "BROOKLYN",
+   "month": 6
+  },
+  "truth": 1209,
+  "got": 1209,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many plumbing complaints did Manhattan have?",
+  "expected": {
+   "complaint_type": "PLUMBING",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "PLUMBING",
+   "borough": "MANHATTAN"
+  },
+  "truth": 15909,
+  "got": 15909,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many water system complaints were made on Staten Island?",
+  "expected": {
+   "complaint_type": "Water System",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "Water System",
+   "borough": "STATEN ISLAND"
+  },
+  "truth": 5865,
+  "got": 5865,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many complaints were filed in Queens in March, of any kind?",
+  "expected": {
+   "borough": "QUEENS",
+   "month": 3
+  },
+  "filters": {
+   "borough": "QUEENS",
+   "month": 3
+  },
+  "truth": 68731,
+  "got": 68731,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many noise complaints about businesses were there in Manhattan?",
+  "expected": {
+   "complaint_type": "Noise - Commercial",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "Noise - Commercial",
+   "borough": "MANHATTAN"
+  },
+  "truth": 21147,
+  "got": 21147,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many paint or plaster complaints came from the Bronx?",
+  "expected": {
+   "complaint_type": "PAINT/PLASTER",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "PAINT/PLASTER",
+   "borough": "BRONX"
+  },
+  "truth": 21900,
+  "got": 21900,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many damaged tree reports were there in Staten Island?",
+  "expected": {
+   "complaint_type": "Damaged Tree",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "Damaged Tree",
+   "borough": "STATEN ISLAND"
+  },
+  "truth": 3880,
+  "got": 3880,
+  "outcome": "correct"
+ },
+ {
+  "split": "first",
+  "prompt": "with_month_rule",
+  "question": "How many dirty condition complaints did Brooklyn file in August?",
+  "expected": {
+   "complaint_type": "Dirty Condition",
+   "borough": "BROOKLYN",
+   "month": 8
+  },
+  "filters": {
+   "complaint_type": "Dirty Condition",
+   "borough": "BROOKLYN",
+   "month": 8
+  },
+  "truth": 2077,
+  "got": 2077,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many illegal parking complaints did Brooklyn have?",
+  "expected": {
+   "complaint_type": "Illegal Parking",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Illegal Parking",
+   "borough": "Brooklyn",
+   "month": 1
+  },
+  "truth": 228558,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many residential noise complaints came from Queens?",
+  "expected": {
+   "complaint_type": "Noise - Residential",
+   "borough": "QUEENS"
+  },
+  "filters": {},
+  "truth": 74632,
+  "got": 3655759,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many rodent sightings were reported in Brooklyn?",
+  "expected": {
+   "complaint_type": "Rodent",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Rodent",
+   "borough": "Brooklyn",
+   "month": 1
+  },
+  "truth": 11045,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many blocked driveway complaints were there in the Bronx?",
+  "expected": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "Bronx",
+   "month": 1
+  },
+  "truth": 27113,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many heat or hot water complaints did Manhattan file?",
+  "expected": {
+   "complaint_type": "HEAT/HOT WATER",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "HEAT/HOT WATER",
+   "borough": "MANHATTAN",
+   "month": 12
+  },
+  "truth": 76747,
+  "got": 15586,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many damaged tree reports came from Queens?",
+  "expected": {
+   "complaint_type": "Damaged Tree",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Damaged Tree",
+   "borough": "Queens",
+   "month": 1
+  },
+  "truth": 12533,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many plumbing problems were reported in the Bronx?",
+  "expected": {
+   "complaint_type": "PLUMBING",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "Plumbing",
+   "borough": "Bronx",
+   "month": 1
+  },
+  "truth": 24456,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many abandoned vehicles were reported in Brooklyn?",
+  "expected": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "Brooklyn",
+   "month": 1
+  },
+  "truth": 19981,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many illegal parking complaints were filed in May?",
+  "expected": {
+   "complaint_type": "Illegal Parking",
+   "month": 5
+  },
+  "filters": {
+   "complaint_type": "Illegal Parking",
+   "month": 5
+  },
+  "truth": 51557,
+  "got": 51557,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many complaints of any kind did the Bronx file in February?",
+  "expected": {
+   "borough": "BRONX",
+   "month": 2
+  },
+  "filters": {
+   "complaint_type": "*",
+   "borough": "Bronx",
+   "month": 2
+  },
+  "truth": 58155,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many dirty condition reports came from Queens in September?",
+  "expected": {
+   "complaint_type": "Dirty Condition",
+   "borough": "QUEENS",
+   "month": 9
+  },
+  "filters": {
+   "complaint_type": "Dirty Conditions",
+   "borough": "Queens",
+   "month": 9
+  },
+  "truth": 1604,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "held_out",
+  "prompt": "plain",
+  "question": "How many street condition complaints were there in Staten Island?",
+  "expected": {
+   "complaint_type": "Street Condition",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "street condition",
+   "borough": "Staten Island",
+   "month": 1
+  },
+  "truth": 6497,
+  "got": 0,
+  "outcome": "silent_zero"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many illegal parking complaints did Brooklyn have?",
+  "expected": {
+   "complaint_type": "Illegal Parking",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Illegal Parking",
+   "borough": "BROOKLYN",
+   "month": 1
+  },
+  "truth": 228558,
+  "got": 17849,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many residential noise complaints came from Queens?",
+  "expected": {
+   "complaint_type": "Noise - Residential",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Noise - Residential",
+   "borough": "QUEENS",
+   "month": 1
+  },
+  "truth": 74632,
+  "got": 4728,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many rodent sightings were reported in Brooklyn?",
+  "expected": {
+   "complaint_type": "Rodent",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Rodent",
+   "borough": "BROOKLYN",
+   "month": 1
+  },
+  "truth": 11045,
+  "got": 706,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many blocked driveway complaints were there in the Bronx?",
+  "expected": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "BRONX",
+   "month": 1
+  },
+  "truth": 27113,
+  "got": 2193,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many heat or hot water complaints did Manhattan file?",
+  "expected": {
+   "complaint_type": "HEAT/HOT WATER",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "HEAT/HOT WATER",
+   "borough": "MANHATTAN",
+   "month": 1
+  },
+  "truth": 76747,
+  "got": 15538,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many damaged tree reports came from Queens?",
+  "expected": {
+   "complaint_type": "Damaged Tree",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Damaged Tree",
+   "borough": "QUEENS"
+  },
+  "truth": 12533,
+  "got": 12533,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many plumbing problems were reported in the Bronx?",
+  "expected": {
+   "complaint_type": "PLUMBING",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "PLUMBING",
+   "borough": "BRONX",
+   "month": 1
+  },
+  "truth": 24456,
+  "got": 2543,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many abandoned vehicles were reported in Brooklyn?",
+  "expected": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "BROOKLYN"
+  },
+  "truth": 19981,
+  "got": 19981,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many illegal parking complaints were filed in May?",
+  "expected": {
+   "complaint_type": "Illegal Parking",
+   "month": 5
+  },
+  "filters": {
+   "complaint_type": "Illegal Parking",
+   "month": 5
+  },
+  "truth": 51557,
+  "got": 51557,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many complaints of any kind did the Bronx file in February?",
+  "expected": {
+   "borough": "BRONX",
+   "month": 2
+  },
+  "filters": {
+   "borough": "BRONX",
+   "month": 2
+  },
+  "truth": 58155,
+  "got": 58155,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many dirty condition reports came from Queens in September?",
+  "expected": {
+   "complaint_type": "Dirty Condition",
+   "borough": "QUEENS",
+   "month": 9
+  },
+  "filters": {
+   "complaint_type": "Dirty Condition",
+   "borough": "QUEENS",
+   "month": 9
+  },
+  "truth": 1604,
+  "got": 1604,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_vocabulary",
+  "question": "How many street condition complaints were there in Staten Island?",
+  "expected": {
+   "complaint_type": "Street Condition",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "Street Condition",
+   "borough": "STATEN ISLAND",
+   "month": 1
+  },
+  "truth": 6497,
+  "got": 664,
+  "outcome": "wrong_number"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many illegal parking complaints did Brooklyn have?",
+  "expected": {
+   "complaint_type": "Illegal Parking",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Illegal Parking",
+   "borough": "BROOKLYN"
+  },
+  "truth": 228558,
+  "got": 228558,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many residential noise complaints came from Queens?",
+  "expected": {
+   "complaint_type": "Noise - Residential",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Noise - Residential",
+   "borough": "QUEENS"
+  },
+  "truth": 74632,
+  "got": 74632,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many rodent sightings were reported in Brooklyn?",
+  "expected": {
+   "complaint_type": "Rodent",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Rodent",
+   "borough": "BROOKLYN"
+  },
+  "truth": 11045,
+  "got": 11045,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many blocked driveway complaints were there in the Bronx?",
+  "expected": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "Blocked Driveway",
+   "borough": "BRONX"
+  },
+  "truth": 27113,
+  "got": 27113,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many heat or hot water complaints did Manhattan file?",
+  "expected": {
+   "complaint_type": "HEAT/HOT WATER",
+   "borough": "MANHATTAN"
+  },
+  "filters": {
+   "complaint_type": "HEAT/HOT WATER",
+   "borough": "MANHATTAN"
+  },
+  "truth": 76747,
+  "got": 76747,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many damaged tree reports came from Queens?",
+  "expected": {
+   "complaint_type": "Damaged Tree",
+   "borough": "QUEENS"
+  },
+  "filters": {
+   "complaint_type": "Damaged Tree",
+   "borough": "QUEENS"
+  },
+  "truth": 12533,
+  "got": 12533,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many plumbing problems were reported in the Bronx?",
+  "expected": {
+   "complaint_type": "PLUMBING",
+   "borough": "BRONX"
+  },
+  "filters": {
+   "complaint_type": "PLUMBING",
+   "borough": "BRONX"
+  },
+  "truth": 24456,
+  "got": 24456,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many abandoned vehicles were reported in Brooklyn?",
+  "expected": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "BROOKLYN"
+  },
+  "filters": {
+   "complaint_type": "Abandoned Vehicle",
+   "borough": "BROOKLYN"
+  },
+  "truth": 19981,
+  "got": 19981,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many illegal parking complaints were filed in May?",
+  "expected": {
+   "complaint_type": "Illegal Parking",
+   "month": 5
+  },
+  "filters": {
+   "complaint_type": "Illegal Parking",
+   "month": 5
+  },
+  "truth": 51557,
+  "got": 51557,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many complaints of any kind did the Bronx file in February?",
+  "expected": {
+   "borough": "BRONX",
+   "month": 2
+  },
+  "filters": {
+   "borough": "BRONX",
+   "month": 2
+  },
+  "truth": 58155,
+  "got": 58155,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many dirty condition reports came from Queens in September?",
+  "expected": {
+   "complaint_type": "Dirty Condition",
+   "borough": "QUEENS",
+   "month": 9
+  },
+  "filters": {
+   "complaint_type": "Dirty Condition",
+   "borough": "QUEENS",
+   "month": 9
+  },
+  "truth": 1604,
+  "got": 1604,
+  "outcome": "correct"
+ },
+ {
+  "split": "held_out",
+  "prompt": "with_month_rule",
+  "question": "How many street condition complaints were there in Staten Island?",
+  "expected": {
+   "complaint_type": "Street Condition",
+   "borough": "STATEN ISLAND"
+  },
+  "filters": {
+   "complaint_type": "Street Condition",
+   "borough": "STATEN ISLAND"
+  },
+  "truth": 6497,
+  "got": 6497,
+  "outcome": "correct"
+ }
+]
